@@ -10,7 +10,10 @@ public class GameSession
     {
         get
         {
-            if (instance == null) instance = new GameSession();
+            if (instance == null) 
+            {
+                instance = new GameSession();
+            }
             return instance;
         }
     }
